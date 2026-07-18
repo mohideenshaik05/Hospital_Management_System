@@ -1,0 +1,120 @@
+<!--================ APPOINTMENT =================-->
+
+<section class="appointment" id="appointment">
+    <link rel="stylesheet" href="style.css">
+
+    <div class="appointment-container">
+
+        <!-- Left Side -->
+
+        <div class="appointment-content">
+
+            <span class="section-tag">
+                🩺 Book an Appointment
+            </span>
+
+            <h2>Schedule Your Visit with Apollo Hospitals</h2>
+
+            <p>
+                Book your consultation with our experienced specialists across
+                Cardiology, Neurology, Orthopedics, Oncology, Pediatrics,
+                General Medicine and many other departments.
+            </p>
+
+            <p>
+                Apollo Hospitals provides world-class healthcare using advanced
+                technology, modern diagnostic facilities, experienced doctors,
+                and personalized treatment plans for every patient.
+            </p>
+
+            <div class="appointment-features">
+
+                <div class="feature">
+                    ✅ Experienced Specialist Doctors
+                </div>
+
+                <div class="feature">
+                    🏥 Modern Medical Infrastructure
+                </div>
+
+                <div class="feature">
+                    ❤️ 24×7 Emergency Care
+                </div>
+
+                <div class="feature">
+                    📋 Online Appointment Booking
+                </div>
+
+                <div class="feature">
+                    💊 Complete Health Checkups
+                </div>
+
+                <div class="feature">
+                    🚑 Instant Emergency Support
+                </div>
+
+            </div>
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgXz6PkseD-S0MlPo8OQhDN0QmbQp0tDxaysVgnovpCIZKPU9w7wO-fR4&s=10"alt="Apollo Appointment">
+                 alt="Apollo Appointment"
+                 class="appointment-image">
+
+        </div>
+
+    <div class="appointment-form">
+
+    <h3>Book Appointment</h3>
+
+    <form id="appointmentForm" action="appointmentsuccess.html" method="get">
+
+        <input type="text"
+               id="name"
+               name="name"
+               placeholder="Full Name"
+               required>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Email Address"
+               required>
+
+        <input type="tel"
+               id="phone"
+               name="phone"
+               placeholder="Phone Number"
+               required>
+
+        <select id="department"
+                name="department"
+                required>
+
+            <option value="">Select Department</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Orthopedics</option>
+            <option>Dermatology</option>
+            <option>Pediatrics</option>
+            <option>General Medicine</option>
+            <option>ENT</option>
+            <option>Emergency Medicine</option>
+
+        </select>
+
+        <input type="date" name="date" required>
+
+        <input type="time" name="time" required>
+
+        <textarea
+            name="problem"
+            rows="5"
+            placeholder="Describe Your Health Concern"></textarea>
+
+        <button type="submit">
+            <i class="fa-solid fa-calendar-check"></i>
+            Confirm Appointment
+        </button>
+
+    </form>
+
+</div>
